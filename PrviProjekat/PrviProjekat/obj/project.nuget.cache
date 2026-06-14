@@ -1,0 +1,20 @@
+{
+  "version": 2,
+<<<<<<< HEAD
+  "dgSpecHash": "BB8a+sVwHJw=",
+=======
+  "dgSpecHash": "AiaSI3uJqkHns9ObrkWdDF1qqPs1pI21CgFED4C5WW4qWiEvrQZ0/Q1jK8Wn8qp0LR9d/Xq+oLAv5Imf3Vx0aw==",
+>>>>>>> 7e40fdaba0a044a223a94962d8ea578e45006ec5
+  "success": true,
+  "projectFilePath": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\PrviProjekat.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Djokye\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\9.0.10\\microsoft.extensions.caching.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\Djokye\\.nuget\\packages\\microsoft.extensions.caching.memory\\9.0.10\\microsoft.extensions.caching.memory.9.0.10.nupkg.sha512",
+    "C:\\Users\\Djokye\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\Djokye\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.10\\microsoft.extensions.logging.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\Djokye\\.nuget\\packages\\microsoft.extensions.options\\9.0.10\\microsoft.extensions.options.9.0.10.nupkg.sha512",
+    "C:\\Users\\Djokye\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.10\\microsoft.extensions.primitives.9.0.10.nupkg.sha512",
+    "C:\\Users\\Djokye\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.10\\system.diagnostics.diagnosticsource.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

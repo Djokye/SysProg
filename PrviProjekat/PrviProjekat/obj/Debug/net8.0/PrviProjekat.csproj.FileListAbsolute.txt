@@ -1,0 +1,34 @@
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Shared\slika.png
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Shared\txt.txt.txt
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Shared\word.docx
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\PrviProjekat.exe
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\PrviProjekat.deps.json
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\PrviProjekat.runtimeconfig.json
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\PrviProjekat.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\PrviProjekat.pdb
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.csproj.AssemblyReference.cache
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.AssemblyInfoInputs.cache
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.AssemblyInfo.cs
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.csproj.CoreCompileInputs.cache
+<<<<<<< HEAD
+=======
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.csproj.CopyComplete
+>>>>>>> 7e40fdaba0a044a223a94962d8ea578e45006ec5
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\refint\PrviProjekat.dll
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.pdb
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProjekat.genruntimeconfig.cache
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\ref\PrviProjekat.dll
+<<<<<<< HEAD
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\obj\Debug\net8.0\PrviProj.4BB8DFEC.Up2Date
+C:\Users\Djokye\Desktop\SysProg\PrviProjekat\PrviProjekat\bin\Debug\net8.0\Shared\nsto.txt
+=======
+>>>>>>> 7e40fdaba0a044a223a94962d8ea578e45006ec5

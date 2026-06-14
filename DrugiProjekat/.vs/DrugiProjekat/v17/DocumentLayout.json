@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\drugiprojekat\\drugiprojekat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|solutionrelative:drugiprojekat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\drugiprojekat\\drugiprojekat\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|solutionrelative:drugiprojekat\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\drugiprojekat\\drugiprojekat\\webserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|solutionrelative:drugiprojekat\\webserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\drugiprojekat\\drugiprojekat\\requestqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|solutionrelative:drugiprojekat\\requestqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\drugiprojekat\\drugiprojekat\\cache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D503D283-5BE6-4BD6-BA68-0B4C8E064480}|DrugiProjekat\\DrugiProjekat.csproj|solutionrelative:drugiprojekat\\cache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cache.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\Cache.cs",
+              "RelativeDocumentMoniker": "DrugiProjekat\\Cache.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\Cache.cs",
+              "RelativeToolTip": "DrugiProjekat\\Cache.cs",
+              "ViewState": "AQIAABMAAABgZmZmZmYswAUAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T17:47:45.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\Logger.cs",
+              "RelativeDocumentMoniker": "DrugiProjekat\\Logger.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\Logger.cs",
+              "RelativeToolTip": "DrugiProjekat\\Logger.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAYwCAAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T17:46:45.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\Program.cs",
+              "RelativeDocumentMoniker": "DrugiProjekat\\Program.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\Program.cs",
+              "RelativeToolTip": "DrugiProjekat\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T17:31:56.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RequestQueue.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\RequestQueue.cs",
+              "RelativeDocumentMoniker": "DrugiProjekat\\RequestQueue.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\RequestQueue.cs",
+              "RelativeToolTip": "DrugiProjekat\\RequestQueue.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T17:49:46.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebServer.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\WebServer.cs",
+              "RelativeDocumentMoniker": "DrugiProjekat\\WebServer.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\DrugiProjekat\\DrugiProjekat\\WebServer.cs",
+              "RelativeToolTip": "DrugiProjekat\\WebServer.cs",
+              "ViewState": "AQIAAJgAAABgAAAAAAAswKkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T17:43:54.004Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

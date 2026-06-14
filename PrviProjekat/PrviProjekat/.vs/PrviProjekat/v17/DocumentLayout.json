@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\prviprojekat\\prviprojekat\\webserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|solutionrelative:webserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\prviprojekat\\prviprojekat\\requestqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|solutionrelative:requestqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\prviprojekat\\prviprojekat\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|solutionrelative:logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\prviprojekat\\prviprojekat\\cache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|solutionrelative:cache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|c:\\users\\djokye\\desktop\\sysprog\\prviprojekat\\prviprojekat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3006A7C9-A6D3-49EF-85DC-4291EF6D96FC}|PrviProjekat.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T16:38:05.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RequestQueue.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\RequestQueue.cs",
+              "RelativeDocumentMoniker": "RequestQueue.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\RequestQueue.cs",
+              "RelativeToolTip": "RequestQueue.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T16:41:33.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebServer.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\WebServer.cs",
+              "RelativeDocumentMoniker": "WebServer.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\WebServer.cs",
+              "RelativeToolTip": "WebServer.cs",
+              "ViewState": "AQIAAIYAAAAAaGZmZmYOwIoAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T16:38:05.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\Logger.cs",
+              "RelativeDocumentMoniker": "Logger.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\Logger.cs",
+              "RelativeToolTip": "Logger.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T16:38:05.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cache.cs",
+              "DocumentMoniker": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\Cache.cs",
+              "RelativeDocumentMoniker": "Cache.cs",
+              "ToolTip": "C:\\Users\\Djokye\\Desktop\\SysProg\\PrviProjekat\\PrviProjekat\\Cache.cs",
+              "RelativeToolTip": "Cache.cs",
+              "ViewState": "AQIAAA0AAACA//////8PwDQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T16:38:05.074Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
